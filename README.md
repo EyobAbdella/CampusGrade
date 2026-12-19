@@ -1,4 +1,1 @@
-1. **git clone https://github.com/YOUR_USERNAME/student-grading.git**
-2. ** cd student-grading **
-3. **npm install**
-4. **node index.js**
+Open `index.html` in a browser. Enter the student's details, college course names, and scores. Add or remove courses as needed to see the average, each course grade, and the final pass/fail result.
